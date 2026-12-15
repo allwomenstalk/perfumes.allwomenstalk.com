@@ -1,5 +1,5 @@
 ---
-title: "Low-Key Fragrances 🤳 for Girls Who Love to Wear Perfume to Work ..."
+title: "Low-Key Fragrances for Girls Who Love to Wear Perfume to Work ..."
 description: "Si by Armani; Intrusion by Oscar De La Renta; Oh Lola by Marc Jacobs; Be Delicious by DKNY; Poppy by Coach"
 url: "https://perfumes.allwomenstalk.com/low-key-fragrances-that-are-fit-for-the-office/"
 category: "perfumes"
