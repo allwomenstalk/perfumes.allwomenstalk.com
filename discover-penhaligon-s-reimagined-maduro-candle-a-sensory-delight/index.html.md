@@ -3,7 +3,7 @@ title: "Why Penhaligon's Maduro Candle is the Talk of the Town..."
 description: "A Beloved Scent for Modern Rituals; Dressed in William's Green; Elevating Home Ambiance"
 url: "https://perfumes.allwomenstalk.com/discover-penhaligon-s-reimagined-maduro-candle-a-sensory-delight/"
 category: "perfumes"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # Why Penhaligon's Maduro Candle is the Talk of the Town...

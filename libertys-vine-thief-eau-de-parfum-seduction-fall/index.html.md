@@ -3,7 +3,7 @@ title: "Liberty’s Vine Thief Eau de Parfum Redefines the Art of Seduction This
 description: "The Legacy – Liberty London’s Signature Rebellion in Scent Form; The Opening – Strawberry Liquor and Orris in Bloom"
 url: "https://perfumes.allwomenstalk.com/libertys-vine-thief-eau-de-parfum-seduction-fall/"
 category: "perfumes"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # Liberty’s Vine Thief Eau de Parfum Redefines the Art of Seduction This Fall …

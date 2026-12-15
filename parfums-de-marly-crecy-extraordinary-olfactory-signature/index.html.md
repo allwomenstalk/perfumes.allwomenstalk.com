@@ -3,7 +3,7 @@ title: "Parfums de Marly’s Crécy: An Extraordinary Olfactory Signature Inspir
 description: "The Olfactory Architecture: A Study in Contrasts; Iris Butter: The Luxury of an Extraordinary Ingredient"
 url: "https://perfumes.allwomenstalk.com/parfums-de-marly-crecy-extraordinary-olfactory-signature/"
 category: "perfumes"
-last_updated: "2026-11-09"
+last_updated: "2026-12-15"
 ---
 
 # Parfums de Marly’s Crécy: An Extraordinary Olfactory Signature Inspired by the Art of French Refinement
