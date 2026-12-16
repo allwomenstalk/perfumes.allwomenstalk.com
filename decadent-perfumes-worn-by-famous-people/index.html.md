@@ -3,7 +3,7 @@ title: "7 Decadent Perfumes Worn by Famous People ..."
 description: "Marilyn Monroe-Chanel No. 5; Marie Antoinette-Black Jade by Lubin; Elizabeth I-Elizabeth; Grace Kelly-Gin Fizz by Lubin"
 url: "https://perfumes.allwomenstalk.com/decadent-perfumes-worn-by-famous-people/"
 category: "perfumes"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Decadent Perfumes Worn by Famous People ...
@@ -56,15 +56,15 @@ While some of these perfumes can literally make you feel like a queen for the da
 
 ## Related Posts
 
-- [perfume notes combination](https://perfumes.allwomenstalk.com/most-attractive-scents-to-men-that-will-bring-them-to-their-knees/)
 - [smelling hair addiction](https://hair.allwomenstalk.com/hairsprays-that-smell-as-good-as-they-work/)
+- [best smelling candle for home](https://lifestyle.allwomenstalk.com/best-candle-scents-to-choose-for-your-home/)
+- [perfume notes combination](https://perfumes.allwomenstalk.com/most-attractive-scents-to-men-that-will-bring-them-to-their-knees/)
+- [halle berry exotic jasmine perfume](https://perfumes.allwomenstalk.com/jasmine-scented-perfumes-that-will-blow-your-mind/)
+- [floral designer perfumes](https://perfumes.allwomenstalk.com/inexpensive-floral-perfumes-that-are-perfect-as-gifts/)
+- [seema anand ted talk](https://perfumes.allwomenstalk.com/ways-perfumes-make-you-more-seductive/)
 - [seven five seven dazzle perfume](https://perfumes.allwomenstalk.com/of-my-favorite-perfumes-you-should-consider-trying/)
 - [flamestop sunshine](https://lifestyle.allwomenstalk.com/of-the-most-delicious-scented-candles-to-make-your-space-smell-sweet/)
-- [seema anand ted talk](https://perfumes.allwomenstalk.com/ways-perfumes-make-you-more-seductive/)
-- [halle berry exotic jasmine perfume](https://perfumes.allwomenstalk.com/jasmine-scented-perfumes-that-will-blow-your-mind/)
-- [best smelling candle for home](https://lifestyle.allwomenstalk.com/best-candle-scents-to-choose-for-your-home/)
 - [fun facts about perfumes](https://perfumes.allwomenstalk.com/fun-facts-about-perfume-you-never-wouldve-known/)
-- [floral designer perfumes](https://perfumes.allwomenstalk.com/inexpensive-floral-perfumes-that-are-perfect-as-gifts/)
 - [loveswept perfume](https://perfumes.allwomenstalk.com/amazing-fragrances-from-sephora-that-you-will-love/)
 - [7 Strange Perfume Scents ...](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
 - [7 Summer Perfumes I Adore ...](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)

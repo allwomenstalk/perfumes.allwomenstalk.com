@@ -3,7 +3,7 @@ title: "Penhaligon’s New Fortuitous Finley Fragrance Gallops Between Elegance 
 description: "A Portrait Worth Framing - The Story Behind Fortuitous Finley; The Fragrance Profile - Leather-Woody Gourmand With Sophisticated Bite"
 url: "https://perfumes.allwomenstalk.com/penhaligons-fortuitous-finley-fragrance-elegance-seduction/"
 category: "perfumes"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # Penhaligon’s New Fortuitous Finley Fragrance Gallops Between Elegance and Wild Seduction This Lunar New Year …
