@@ -70,16 +70,16 @@ So girls, now that you know all of the different scents that will drive men craz
 
 ## Related Posts
 
-- [how to make your own perfume](https://perfumes.allwomenstalk.com/steps-to-making-your-own-perfume/)
-- [ocean by giorgio armani](https://perfumes.allwomenstalk.com/water-inspired-perfumes-to-try/)
-- [loreal paris riche stylo infinite](https://beauty.allwomenstalk.com/new-perfumes-well-be-rocking-this-season/)
 - [perfumes for mothers](https://perfumes.allwomenstalk.com/perfumes-for-your-mom-for-mothers-day/)
+- [ocean by giorgio armani](https://perfumes.allwomenstalk.com/water-inspired-perfumes-to-try/)
+- [ladies perfume in qatar](https://perfumes.allwomenstalk.com/seductive-perfumes-that-you-should-try/)
+- [loreal paris riche stylo infinite](https://beauty.allwomenstalk.com/new-perfumes-well-be-rocking-this-season/)
+- [find a similar perfume](https://perfumes.allwomenstalk.com/awesome-perfumes-that-smell-like-soap/)
+- [how to make your own perfume](https://perfumes.allwomenstalk.com/steps-to-making-your-own-perfume/)
 - [best lush perfume](https://perfumes.allwomenstalk.com/all-natural-lush-perfumes/)
+- [punk perfume](https://perfumes.allwomenstalk.com/punk-rock-perfumes-to-try/)
 - [what perfume do guys like most](https://perfumes.allwomenstalk.com/top-perfumes-that-men-love/)
 - [perfume that looks like a can](https://perfumes.allwomenstalk.com/deliciously-sweet-perfumes-that-smell-like-candy/)
-- [ladies perfume in qatar](https://perfumes.allwomenstalk.com/seductive-perfumes-that-you-should-try/)
-- [punk perfume](https://perfumes.allwomenstalk.com/punk-rock-perfumes-to-try/)
-- [find a similar perfume](https://perfumes.allwomenstalk.com/awesome-perfumes-that-smell-like-soap/)
 - [7 Strange Perfume Scents ...](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
 - [7 Summer Perfumes I Adore ...](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
 
