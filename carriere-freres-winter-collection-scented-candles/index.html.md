@@ -3,7 +3,7 @@ title: "Carriere Freres Winter Collection - 3 Divine Scented Candles that Celebr
 description: "Carriere Freres Winter Collection - 3 Divine Scented Candles that Celebrate The New Season … There is a particular poetry to winter - a serene hush that…"
 url: "https://perfumes.allwomenstalk.com/carriere-freres-winter-collection-scented-candles/"
 category: "perfumes"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # Carriere Freres Winter Collection \- 3 Divine Scented Candles that Celebrate The New Season
