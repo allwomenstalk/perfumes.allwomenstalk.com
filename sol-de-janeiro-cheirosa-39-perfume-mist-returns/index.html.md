@@ -3,7 +3,7 @@ title: "Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback �
 description: "A Fragrance with History - and Heart; The Notes: A Tropical Gourmand That Feels Like Summer; A Fan-Fueled Revival; Wear It Like a Memory"
 url: "https://perfumes.allwomenstalk.com/sol-de-janeiro-cheirosa-39-perfume-mist-returns/"
 category: "perfumes"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback …
