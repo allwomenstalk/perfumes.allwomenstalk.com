@@ -1,12 +1,12 @@
 ---
-title: "7 Strange Perfume Scents ..."
-description: "Burgers; Strong Cheese; Yourself; Cannabis; Bodily Fluids"
+title: "7 Strange Perfume Scents"
+description: "If you’re beginning to find ordinary scent a little boring, you’re in luck."
 url: "https://perfumes.allwomenstalk.com/strange-perfume-scents/"
 category: "perfumes"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 7 Strange Perfume Scents ...
+# 7 Strange Perfume Scents
 
 If you’re beginning to find ordinary scent a little boring, you’re in luck. Recent years have seen a real diversification in the perfume market so that along with ‘traditional’ scents like fruits, musks, flowers and woods, you can now also buy a wide variety of wildly unconventional colognes which range from quirky and interesting to downright revolting. Apparently it’s possible to bottle pretty much every aroma around, so you can smell of anything from ‘salt air’ to (and I’m not kidding) the ‘dregs’ in a wine glass. To give you a good idea of the kind of unusual fragrances available to you, I’ve put together a list of 7 strange perfume scents.
 
@@ -40,22 +40,20 @@ Comme des Garcons, famous for creating scents around the smells of leaves and ta
 
 Perfume, the experts tell us, has become boring. In order to keep things fresh and exciting, it’s necessary to branch out into new territory and explore new fragrance concepts. This list of 7 strange perfume scents should give you an idea of just how avante garde the market is getting; do you have any comments to contribute?
 
-Top image source: [demeterfragrance.com](https://goo.gl/vND30o)
-
 ## Related Posts
 
-- [floral designer perfumes](https://perfumes.allwomenstalk.com/deliciously-warm-floral-perfumes-that-are-just-perfect-for-winter/)
-- [parfum dolce & gabbana la roue de la fortune sepho...](https://perfumes.allwomenstalk.com/luscious-perfumes-from-dg/)
-- [top ladies perfume](https://perfumes.allwomenstalk.com/all-time-best-womens-perfumes/)
-- [perfumes father's day](https://gifts.allwomenstalk.com/great-fragrances-for-fathers-day/)
-- [8 Brand New Perfumes ...](https://perfumes.allwomenstalk.com/brand-new-perfumes/)
+- [7 Tips to Make Your Perfume Stay Fresh](https://perfumes.allwomenstalk.com/tips-to-make-your-perfume-stay-fresh/)
 - [sexiest winter perfume](https://perfumes.allwomenstalk.com/sexy-perfumes-for-winter/)
-- [perfume applying tips](https://perfumes.allwomenstalk.com/tips-on-how-to-wear-perfume/)
+- [perfumes father's day](https://gifts.allwomenstalk.com/great-fragrances-for-fathers-day/)
+- [parfum dolce & gabbana la roue de la fortune sephora](https://perfumes.allwomenstalk.com/luscious-perfumes-from-dg/)
+- [floral designer perfumes](https://perfumes.allwomenstalk.com/deliciously-warm-floral-perfumes-that-are-just-perfect-for-winter/)
+- [top ladies perfume](https://perfumes.allwomenstalk.com/all-time-best-womens-perfumes/)
 - [color le smoky hollywood icon](https://perfumes.allwomenstalk.com/soft-summery-scents-for-evening/)
-- [7 Tips to Make Your Perfume Stay Fresh ...](https://perfumes.allwomenstalk.com/tips-to-make-your-perfume-stay-fresh/)
+- [perfume applying tips](https://perfumes.allwomenstalk.com/tips-on-how-to-wear-perfume/)
 - [amarige givenchy notes](https://perfumes.allwomenstalk.com/the-8-perfume-families/)
-- [7 Summer Perfumes I Adore ...](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
-- [7 New Perfumes for Men ...](https://perfumes.allwomenstalk.com/new-perfumes-for-men/)
+- [8 Brand New Perfumes](https://perfumes.allwomenstalk.com/brand-new-perfumes/)
+- [7 Summer Perfumes I Adore](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
+- [7 New Perfumes for Men](https://perfumes.allwomenstalk.com/new-perfumes-for-men/)
 
 ## Site Information
 
