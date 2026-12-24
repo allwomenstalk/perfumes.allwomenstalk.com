@@ -3,7 +3,7 @@ title: "10 Most Charmingly Memorable Scents for Men This Christmas"
 description: "Treat a special man in your life with a gorgeous perfume this Christmas."
 url: "https://perfumes.allwomenstalk.com/most-charmingly-memorable-scents-for-men-this-christmas/"
 category: "perfumes"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 10 Most Charmingly Memorable Scents for Men This Christmas
