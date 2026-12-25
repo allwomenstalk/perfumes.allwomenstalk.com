@@ -3,7 +3,7 @@ title: "7 Deliciously Warm Floral Perfumes That Are Just Perfect for Winter"
 description: "Floral Perfume **is sweet, feminine, and subtly sexy. Choosing a **floral perfume for the winter months can be harder than during summer."
 url: "https://perfumes.allwomenstalk.com/deliciously-warm-floral-perfumes-that-are-just-perfect-for-winter/"
 category: "perfumes"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # 7 Deliciously Warm Floral Perfumes That Are Just Perfect for Winter
