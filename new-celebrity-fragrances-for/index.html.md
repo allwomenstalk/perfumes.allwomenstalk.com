@@ -1,12 +1,12 @@
 ---
-title: "7 New Celebrity Fragrances for 2012 ..."
-description: "Madonna - Truth or Dare; Intimately Beckham; Katy Perry – Purr; Rihanna Reb'l Fleur; Beyonce, Pulse Summer Edition"
+title: "7 New Celebrity Fragrances for 2012"
+description: "Celebrity fragrances are now hot tickets in the perfume market."
 url: "https://perfumes.allwomenstalk.com/new-celebrity-fragrances-for/"
 category: "perfumes"
-last_updated: "2026-12-20"
+last_updated: "2026-12-24"
 ---
 
-# 7 New Celebrity Fragrances for 2012 ...
+# 7 New Celebrity Fragrances for 2012
 
 Celebrity fragrances are now hot tickets in the perfume market. It used to be an exclusive market just for the pioneers in the fragrance departments of the world’s great perfume houses, but celebrity fragrances have literally taken over with many celebrities’ having multiple fragrances on the market. Many of these star fragrances have earned their place in the market not just because of the star-names but because we like them. Here are 7 New Celebrity Fragrances for 2012:
 
@@ -64,22 +64,20 @@ EVAmour launched in March 2012, is the latest in Eva Longoria’s stable of cele
 
 There are bound to be plenty more new celebrity fragrances for 2012, but maybe there’s one in this list all set to become your favorite. Which of these celebrity fragrances do you think you'll like best, and why? Or is there another celeb scent you're looking forward to more? Do tell!
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/11470174020457883/)
-
 ## Related Posts
 
-- [best sweet smelling perfume for ladies](https://perfumes.allwomenstalk.com/innocent-sweet-perfumes-to-try/)
-- [celebrity fragrance](https://perfumes.allwomenstalk.com/best-celebrity-perfumes-youve-got-to-try/)
-- [what perfume do guys like most](https://perfumes.allwomenstalk.com/top-perfumes-that-men-love/)
-- [best cheap date night fragrances](https://perfumes.allwomenstalk.com/best-date-night-perfumes/)
-- [juicy couture perfumes list](https://perfumes.allwomenstalk.com/awesome-perfumes-for-teenagers/)
-- [tiffany perfume discontinued](https://perfumes.allwomenstalk.com/splendid-perfumes-that-drive-men-crazy/)
-- [spicy oriental perfumes](https://perfumes.allwomenstalk.com/hot-spicy-perfumes-to-test-out/)
 - [essential oils to reduce stress](https://lifestyle.allwomenstalk.com/best-essential-oils-for-a-stress-free-life/)
 - [classic fudge cake shampoo](https://beauty.allwomenstalk.com/beauty-products-that-smell-amazing/)
 - [jessica mclintock perfume](https://perfumes.allwomenstalk.com/perfumes-to-try-in/)
-- [7 Scintillating New Scents for Spring ...](https://perfumes.allwomenstalk.com/7-scintillating-new-scents-for-spring/)
-- [7 Strange Perfume Scents ...](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
+- [spicy oriental perfumes](https://perfumes.allwomenstalk.com/hot-spicy-perfumes-to-test-out/)
+- [celebrity fragrance](https://perfumes.allwomenstalk.com/best-celebrity-perfumes-youve-got-to-try/)
+- [best cheap date night fragrances](https://perfumes.allwomenstalk.com/best-date-night-perfumes/)
+- [juicy couture perfumes list](https://perfumes.allwomenstalk.com/awesome-perfumes-for-teenagers/)
+- [best sweet smelling perfume for ladies](https://perfumes.allwomenstalk.com/innocent-sweet-perfumes-to-try/)
+- [tiffany perfume discontinued](https://perfumes.allwomenstalk.com/splendid-perfumes-that-drive-men-crazy/)
+- [what perfume do guys like most](https://perfumes.allwomenstalk.com/top-perfumes-that-men-love/)
+- [7 Scintillating New Scents for Spring](https://perfumes.allwomenstalk.com/7-scintillating-new-scents-for-spring/)
+- [7 Strange Perfume Scents](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
 
 ## Site Information
 

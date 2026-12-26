@@ -1,12 +1,12 @@
 ---
-title: "7 Great Smelling Colognes to Get Your Man ..."
-description: "DIPTYQUE 34 Eau de Parfum; BLEU DE CHANEL Eau de Parfum Pour Homme Spray; TOM FORD Ombre Leather Perfume"
+title: "7 Great Smelling Colognes to Get Your Man"
+description: "Of course the perfume that you wear is pretty important, but what about colognes for your man? Do you think about how he smells too?"
 url: "https://perfumes.allwomenstalk.com/colognes-to-get-your-man/"
 category: "perfumes"
-last_updated: "2026-12-20"
+last_updated: "2022-08-02"
 ---
 
-# 7 Great Smelling Colognes to Get Your Man ...
+# 7 Great Smelling Colognes to Get Your Man
 
 Of course the perfume that you wear is pretty important, but what about colognes for your man? Do you think about how he smells too? Whether you are a guy looking for your boyfriend to smell better or a girl looking for her man to lure her in, these top colognes for your man are amazing! Not only are they sexy, but they last forever – and smell awesome when they are on!
 
@@ -106,18 +106,18 @@ With this new release of Profumo Parfum Giorgio Armani continues to honor his lu
 
 ## Related Posts
 
-- [perfume that smells like candy](https://perfumes.allwomenstalk.com/fruity-fabulous-perfumes-to-try/)
+- [floral fragrance](https://perfumes.allwomenstalk.com/fantastic-floral-fragrances-for-summer/)
+- [ralph lauren woman perfume discontinued](https://perfumes.allwomenstalk.com/discontinued-perfumes-i-wish-theyd-bring-back/)
+- [what does amber smell like](https://perfumes.allwomenstalk.com/delicious-awesome-perfumes-that-smell-like-coconut/)
+- [scented bottle](https://perfumes.allwomenstalk.com/awesome-perfumes-with-cool-bottles/)
 - [designer deodorant](https://skincare.allwomenstalk.com/luxury-deodorants-to-consider/)
 - [famous perfume recipes](https://perfumes.allwomenstalk.com/perfume-recipes-to-follow/)
-- [floral fragrance](https://perfumes.allwomenstalk.com/fantastic-floral-fragrances-for-summer/)
-- [what does amber smell like](https://perfumes.allwomenstalk.com/delicious-awesome-perfumes-that-smell-like-coconut/)
+- [perfume that smells like candy](https://perfumes.allwomenstalk.com/fruity-fabulous-perfumes-to-try/)
 - [where to buy perfumes cheap](https://perfumes.allwomenstalk.com/fabulous-ways-to-save-money-on-perfume-to-keep-your-piggy-bank-full/)
 - [is rose an aphrodisiac](https://love.allwomenstalk.com/gorgeous-flowers-that-you-didnt-know-were-aphrodisiacs/)
-- [ralph lauren woman perfume discontinued](https://perfumes.allwomenstalk.com/discontinued-perfumes-i-wish-theyd-bring-back/)
 - [celebrity perfumes](https://perfumes.allwomenstalk.com/irresistible-celebrity-perfumes/)
-- [scented bottle](https://perfumes.allwomenstalk.com/awesome-perfumes-with-cool-bottles/)
-- [7 Ways to the Best Perfume for You ...](https://perfumes.allwomenstalk.com/ways-to-the-best-perfume-for-you/)
-- [7 Astonishingly Useful Tips on How to Choose Perfu...](https://perfumes.allwomenstalk.com/astonishingly-useful-tips-on-how-to-choose-perfume-for-him/)
+- [7 Ways to the Best Perfume for You](https://perfumes.allwomenstalk.com/ways-to-the-best-perfume-for-you/)
+- [7 Astonishingly Useful Tips on How to Choose Perfume for Him](https://perfumes.allwomenstalk.com/astonishingly-useful-tips-on-how-to-choose-perfume-for-him/)
 
 ## Site Information
 

@@ -1,9 +1,9 @@
 ---
 title: "The Story Behind Liberty London’s LBTY Fragrance Collection That You Need to Hear"
-description: "The Art of Scent: Crafted with Passion; Soy & Coconut Wax:; A Symphony of Scents: More than Just a Candle; Prices & Availability:"
+description: "Have you ever walked into a room and been instantly transported to another place, purely through the power of scent?"
 url: "https://perfumes.allwomenstalk.com/luxury-fragrances-liberty-london/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2026-03-21"
 ---
 
 # The Story Behind Liberty London’s LBTY Fragrance Collection That You Need to Hear

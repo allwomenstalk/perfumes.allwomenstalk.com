@@ -1,12 +1,12 @@
 ---
-title: "9 Scents That'll Take You on a Trip through Perfume History ..."
-description: "HISTOIRES DE PARFUMS 1725; HISTOIRES DE PARFUMS 1804; HISTOIRES DE PARFUMS 1826; HISTOIRES DE PARFUMS 1828; HISTOIRES DE PARFUMS 1876"
+title: "9 Scents That'll Take You on a Trip through Perfume History"
+description: "If you love history and you love perfumes, then there's a line of scents made just for you, each one documenting a person and time period with a unique…"
 url: "https://perfumes.allwomenstalk.com/scents-thatll-take-you-on-a-trip-through-perfume-history/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2022-08-04"
 ---
 
-# 9 Scents That'll Take You on a Trip through Perfume History ...
+# 9 Scents That'll Take You on a Trip through Perfume History
 
 If you love history and you love perfumes, then there's a line of scents made just for you, each one documenting a person and time period with a unique perfume. It's the HISTOIRES DE PARFUMS collection, and all nine scents are divine, for men and for women.
 
@@ -77,18 +77,18 @@ Which of these perfumes do you want to try first?
 
 ## Related Posts
 
-- [are perfume testers more concentrated](https://perfumes.allwomenstalk.com/secret-tricks-to-get-your-favorite-expensive-fragrance-without-spending-a-fortune/)
-- [It's Time to Consider Switching to a Natural Deodo...](https://skincare.allwomenstalk.com/its-time-to-consider-switching-to-a-natural-deodorant/)
-- [17 Fragrance Hacks to Keep You Smelling Fresh All ...](https://perfumes.allwomenstalk.com/fragrance-hacks-to-keep-you-smelling-fresh-all-day/)
-- [Colognes to Buy Your Man if You Want Him Smelling ...](https://perfumes.allwomenstalk.com/buy-these-colognes-to-keep-your-man-smelling-sexy/)
-- [7 Holiday Candles to Keep Your House Smelling Fest...](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
-- [pumpkin scented body wash](https://beauty.allwomenstalk.com/pumpkin-scented-beauty-products-for-an-extra-boost-of-fall-in-your-life/)
 - [perfume ads video](https://perfumes.allwomenstalk.com/perfume-ads-thatll-make-you-want-to-spritz-on-a-scent/)
-- [These 21 Perfumes Will Make You Feel Warmer in Win...](https://perfumes.allwomenstalk.com/these-perfumes-will-make-you-feel-warmer-in-winter/)
-- [paris color riche le stylo golden emerald](https://perfumes.allwomenstalk.com/perfumes-you-can-share-with-your-man/)
+- [7 Holiday Candles to Keep Your House Smelling Festive](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
 - [best holiday perfumes](https://perfumes.allwomenstalk.com/the-perfumes-youll-want-to-wear-around-the-holidays/)
-- [10 Popular Scents in Perfumes and Colognes ...](https://perfumes.allwomenstalk.com/popular-scents-in-perfumes-and-colognes/)
-- [7 Strange Perfume Scents ...](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
+- [These 21 Perfumes Will Make You Feel Warmer in Winter](https://perfumes.allwomenstalk.com/these-perfumes-will-make-you-feel-warmer-in-winter/)
+- [paris color riche le stylo golden emerald](https://perfumes.allwomenstalk.com/perfumes-you-can-share-with-your-man/)
+- [Colognes to Buy Your Man if You Want Him Smelling Sexy](https://perfumes.allwomenstalk.com/buy-these-colognes-to-keep-your-man-smelling-sexy/)
+- [It's Time to Consider Switching to a Natural Deodorant](https://skincare.allwomenstalk.com/its-time-to-consider-switching-to-a-natural-deodorant/)
+- [are perfume testers more concentrated](https://perfumes.allwomenstalk.com/secret-tricks-to-get-your-favorite-expensive-fragrance-without-spending-a-fortune/)
+- [pumpkin scented body wash](https://beauty.allwomenstalk.com/pumpkin-scented-beauty-products-for-an-extra-boost-of-fall-in-your-life/)
+- [17 Fragrance Hacks to Keep You Smelling Fresh All Day](https://perfumes.allwomenstalk.com/fragrance-hacks-to-keep-you-smelling-fresh-all-day/)
+- [10 Popular Scents in Perfumes and Colognes](https://perfumes.allwomenstalk.com/popular-scents-in-perfumes-and-colognes/)
+- [7 Strange Perfume Scents](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
 
 ## Site Information
 

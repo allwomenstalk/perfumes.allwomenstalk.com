@@ -1,9 +1,9 @@
 ---
 title: "Where Will Diptyque’s Travel Essentials Take You Next"
-description: "Travel-Sized Wonders: What’s in Your Bag?; Curating a Sensory Escape; Beyond Fragrances: Embarking on Sensual Journeys; A Tale of Whimsy and Wanderlust"
+description: "Imagine this : You’re planning an impromptu weekend getaway."
 url: "https://perfumes.allwomenstalk.com/diptyque-travel-essentials/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2025-05-31"
 ---
 
 # Where Will Diptyque’s Travel Essentials Take You Next

@@ -1,12 +1,12 @@
 ---
-title: "11 Most Attractive Scents to Men That Will Bring Them to Their Knees ..."
-description: "Vanilla; Sandalwood; Lavender; Musk; Violets"
+title: "11 Most Attractive Scents to Men That Will Bring Them to Their Knees"
+description: "This time of year, women are either getting new perfumes for presents, or perhaps preparing for Valentine’s Day and in the spirit of things, I thought I…"
 url: "https://perfumes.allwomenstalk.com/most-attractive-scents-to-men-that-will-bring-them-to-their-knees/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2026-08-12"
 ---
 
-# 11 Most Attractive Scents to Men That Will Bring Them to Their Knees ...
+# 11 Most Attractive Scents to Men That Will Bring Them to Their Knees
 
 This time of year, women are either getting new perfumes for presents, or perhaps preparing for Valentine’s Day and in the spirit of things, I thought I would share with you the most attractive scents to men. Scent is one of the most powerful influences to everyone, especially men. Just think about how certain scents remind you of old boyfriends, your mom, your first house as a child, your favorite friend, or anything else. Scent is powerful and what scent you wear affects a good bit of things, including how your man perceives you. Sensual scents are more sexually appealing and seem more sophisticated, while floral scents are more tied to femininity, friends and elegance. Citrus scents are said to be more productive in the office, and specific flowers like gardenia are tied to charm and romance. When working for Estee Lauder once, I learned a good bit about what scents provoke what thoughts to people, and in the meantime, learned what the most attractive scents to men are. Check these out and pick out a perfume with these next time you buy one if you want your guy to drop to his knees in desire.
 
@@ -82,18 +82,18 @@ This article was written in collaboration with editor Lisa Washington.
 
 ## Related Posts
 
-- [flamestop sunshine](https://lifestyle.allwomenstalk.com/of-the-most-delicious-scented-candles-to-make-your-space-smell-sweet/)
-- [floral designer perfumes](https://perfumes.allwomenstalk.com/inexpensive-floral-perfumes-that-are-perfect-as-gifts/)
-- [timeless perfume scents](https://perfumes.allwomenstalk.com/timeless-perfumes-youll-love/)
-- [vanilla perfume drugstore](https://perfumes.allwomenstalk.com/sweet-vanilla-fragrances-that-are-completely-affordable/)
-- [loveswept perfume](https://perfumes.allwomenstalk.com/amazing-fragrances-from-sephora-that-you-will-love/)
-- [best smelling candle for home](https://lifestyle.allwomenstalk.com/best-candle-scents-to-choose-for-your-home/)
-- [seema anand ted talk](https://perfumes.allwomenstalk.com/ways-perfumes-make-you-more-seductive/)
 - [fun facts about perfumes](https://perfumes.allwomenstalk.com/fun-facts-about-perfume-you-never-wouldve-known/)
+- [best smelling candle for home](https://lifestyle.allwomenstalk.com/best-candle-scents-to-choose-for-your-home/)
+- [flamestop sunshine](https://lifestyle.allwomenstalk.com/of-the-most-delicious-scented-candles-to-make-your-space-smell-sweet/)
+- [seema anand ted talk](https://perfumes.allwomenstalk.com/ways-perfumes-make-you-more-seductive/)
+- [floral designer perfumes](https://perfumes.allwomenstalk.com/inexpensive-floral-perfumes-that-are-perfect-as-gifts/)
+- [loveswept perfume](https://perfumes.allwomenstalk.com/amazing-fragrances-from-sephora-that-you-will-love/)
 - [smelling hair addiction](https://hair.allwomenstalk.com/hairsprays-that-smell-as-good-as-they-work/)
 - [halle berry exotic jasmine perfume](https://perfumes.allwomenstalk.com/jasmine-scented-perfumes-that-will-blow-your-mind/)
-- [7 New Perfumes for Men ...](https://perfumes.allwomenstalk.com/new-perfumes-for-men/)
-- [9 Sublime Fragrances for Father's Day He'll Fall i...](https://gifts.allwomenstalk.com/great-fragrances-for-fathers-day/)
+- [vanilla perfume drugstore](https://perfumes.allwomenstalk.com/sweet-vanilla-fragrances-that-are-completely-affordable/)
+- [timeless perfume scents](https://perfumes.allwomenstalk.com/timeless-perfumes-youll-love/)
+- [7 New Perfumes for Men](https://perfumes.allwomenstalk.com/new-perfumes-for-men/)
+- [9 Sublime Fragrances for Father's Day He'll Fall in Love with](https://gifts.allwomenstalk.com/great-fragrances-for-fathers-day/)
 
 ## Site Information
 

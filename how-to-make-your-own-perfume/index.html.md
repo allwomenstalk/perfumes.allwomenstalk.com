@@ -1,12 +1,12 @@
 ---
-title: "How to Make Your Own Perfume ..."
-description: "In this video, Laura shows we gals how to make perfume ! She demonstrates 4 perfumes using essential oil and fractionated coconut oil or water, utilizing…"
+title: "How to Make Your Own Perfume"
+description: "In this video, Laura shows we gals how to make perfume !"
 url: "https://perfumes.allwomenstalk.com/how-to-make-your-own-perfume/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2019-02-21"
 ---
 
-# How to Make Your Own Perfume ...
+# How to Make Your Own Perfume
 
 In this video, Laura shows we gals **how to make perfume**!
 
@@ -28,18 +28,18 @@ Good luck!
 
 ## Related Posts
 
-- [La Rose Aime La Menthe by Carriere Freres - a Must...](https://perfumes.allwomenstalk.com/carriere-freres-la-rose-aime-la-menthe-spring-home-scent/)
-- [13 Intriguing Facts About Carriere Freres - The Fi...](https://perfumes.allwomenstalk.com/carriere-freres-facts-home-scented-wax/)
+- [How to Make Your Own Body Mist](https://perfumes.allwomenstalk.com/easy-make-your-own-body-mist/)
+- [Perfume Tips to Make Your Scent Work Harder](https://perfumes.allwomenstalk.com/perfume-tips-to-make-your-scent-work-harder/)
+- [10 Fabulous Unisex Perfumes on the Market](https://perfumes.allwomenstalk.com/fabulous-unisex-perfumes-on-the-market/)
 - [+essential +oil +companies](https://vityle.com/best-essential-oil-brands/)
-- [Perfume Tips to Make Your Scent Work Harder ...](https://perfumes.allwomenstalk.com/perfume-tips-to-make-your-scent-work-harder/)
-- [15 Most Notorious French Perfume Houses to Dazzle ...](https://perfumes.allwomenstalk.com/notorious-french-perfume-houses/)
-- [4 Carrière Frères Scented Solid Body Soaps to Elev...](https://beauty.allwomenstalk.com/carriere-freres-solid-soaps/)
-- [How to Make Your Own Body Mist ...](https://perfumes.allwomenstalk.com/easy-make-your-own-body-mist/)
 - [how to pick fragrance](https://perfumes.allwomenstalk.com/choosing-perfect-fragrance/)
-- [10 Fabulous Unisex Perfumes on the Market ...](https://perfumes.allwomenstalk.com/fabulous-unisex-perfumes-on-the-market/)
-- [15 Facts about Diptyque - Luxury Fragrance Brand P...](https://perfumes.allwomenstalk.com/facts-about-diptyque-luxury-fragrance/)
-- [7 Steps to a Great Home Made Exfoliator ...](https://skincare.allwomenstalk.com/steps-to-a-great-home-made-exfoliator/)
-- [A Foolproof Guide for Making Your Own Reed Diffuse...](https://diy.allwomenstalk.com/tips-for-making-your-own-reed-diffuser/)
+- [15 Most Notorious French Perfume Houses to Dazzle Your Senses](https://perfumes.allwomenstalk.com/notorious-french-perfume-houses/)
+- [13 Intriguing Facts About Carriere Freres - The Finest Home Scent Maison](https://perfumes.allwomenstalk.com/carriere-freres-facts-home-scented-wax/)
+- [La Rose Aime La Menthe by Carriere Freres - a Must-Have Spring Scent for a Beautiful Home](https://perfumes.allwomenstalk.com/carriere-freres-la-rose-aime-la-menthe-spring-home-scent/)
+- [15 Facts about Diptyque - Luxury Fragrance Brand Parisians Love](https://perfumes.allwomenstalk.com/facts-about-diptyque-luxury-fragrance/)
+- [4 Carrière Frères Scented Solid Body Soaps to Elevate Your Routine](https://beauty.allwomenstalk.com/carriere-freres-solid-soaps/)
+- [7 Steps to a Great Home Made Exfoliator](https://skincare.allwomenstalk.com/steps-to-a-great-home-made-exfoliator/)
+- [A Foolproof Guide for Making Your Own Reed Diffuser](https://diy.allwomenstalk.com/tips-for-making-your-own-reed-diffuser/)
 
 ## Site Information
 

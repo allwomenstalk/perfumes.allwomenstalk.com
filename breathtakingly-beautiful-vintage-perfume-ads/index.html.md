@@ -1,12 +1,12 @@
 ---
-title: "9 Breathtakingly Beautiful Vintage Perfume Ads ..."
-description: "Shocking by Schiaparelli; Lasso by Jean Patou; Evening in Paris by Bourjois; 3 Perfumes in a Can of Spam; Primitiff by Max Factor"
+title: "9 Breathtakingly Beautiful Vintage Perfume Ads"
+description: "These vintage perfume ads feature some of the most popular fragrances of their day."
 url: "https://perfumes.allwomenstalk.com/breathtakingly-beautiful-vintage-perfume-ads/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Breathtakingly Beautiful Vintage Perfume Ads ...
+# 9 Breathtakingly Beautiful Vintage Perfume Ads
 
 These vintage perfume ads feature some of the most popular fragrances of their day. I’ve used one or two of these perfumes in the past, and received great attention. Some of the older fragrances are still being produced today, while others are long discontinued, but available on eBay for large sums of money. Aside from the actual perfume, many vintage perfume ads are available for purchase online and are suitable for framing.
 
@@ -66,18 +66,18 @@ I love vintage advertising, from perfume to liquid stockings. It’s interesting
 
 ## Related Posts
 
-- [colone ads](https://perfumes.allwomenstalk.com/mesmerizing-perfume-ads-with-celebrities/)
-- [perfume crystal bottle](https://perfumes.allwomenstalk.com/gorgeous-vintage-perfume-bottles-youll-lust-after/)
-- [most luxurious bar soap](https://skincare.allwomenstalk.com/seriously-luxurious-bar-soaps-thatll-make-you-throw-out-your-body-wash/)
 - [best scented lotion](https://skincare.allwomenstalk.com/lavender-scented-lotions-sure-to-calm-and-relax-you/)
+- [colone ads](https://perfumes.allwomenstalk.com/mesmerizing-perfume-ads-with-celebrities/)
+- [apple love perfume](https://perfumes.allwomenstalk.com/crisp-and-lively-perfumes-with-apple-notes/)
+- [most luxurious bar soap](https://skincare.allwomenstalk.com/seriously-luxurious-bar-soaps-thatll-make-you-throw-out-your-body-wash/)
+- [yankee candle beads](https://lifestyle.allwomenstalk.com/scent-sational-candle-fragrances-from-yankee-candle-that-will-make-your-home-smell-inviting/)
 - [coach floral rollerball](https://perfumes.allwomenstalk.com/fragrant-rollerball-perfumes-you-should-try/)
 - [amazing scents](https://perfumes.allwomenstalk.com/amazing-scents-that-most-women-cant-resist/)
 - [can i use essential oils as perfume](https://perfumes.allwomenstalk.com/essential-oils-that-you-can-use-as-perfume/)
-- [yankee candle beads](https://lifestyle.allwomenstalk.com/scent-sational-candle-fragrances-from-yankee-candle-that-will-make-your-home-smell-inviting/)
 - [book on perfume](https://books.allwomenstalk.com/beautiful-books-about-fragrances/)
-- [apple love perfume](https://perfumes.allwomenstalk.com/crisp-and-lively-perfumes-with-apple-notes/)
-- [9 Jaw-Dropping Louboutin Shoes ...](https://shoes.allwomenstalk.com/jaw-dropping-louboutin-shoes/)
-- [9 Fabulous Jimmy Choo Shoes ...](https://shoes.allwomenstalk.com/fabulous-jimmy-choo-shoes/)
+- [perfume crystal bottle](https://perfumes.allwomenstalk.com/gorgeous-vintage-perfume-bottles-youll-lust-after/)
+- [9 Jaw-Dropping Louboutin Shoes](https://shoes.allwomenstalk.com/jaw-dropping-louboutin-shoes/)
+- [9 Fabulous Jimmy Choo Shoes](https://shoes.allwomenstalk.com/fabulous-jimmy-choo-shoes/)
 
 ## Site Information
 

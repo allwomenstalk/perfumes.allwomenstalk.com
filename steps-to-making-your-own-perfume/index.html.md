@@ -1,12 +1,12 @@
 ---
-title: "8 Steps to Making Your Own Perfume ..."
-description: "Choose the Right Oil; Choose the Right Essential Oils; Know What Scent You Want; Solid or Spray?; Find a Pretty Container to Put It in"
+title: "8 Steps to Making Your Own Perfume"
+description: "Learning all of the steps for making your own perfume can be challenging!"
 url: "https://perfumes.allwomenstalk.com/steps-to-making-your-own-perfume/"
 category: "perfumes"
-last_updated: "2026-12-20"
+last_updated: "2013-05-21"
 ---
 
-# 8 Steps to Making Your Own Perfume ...
+# 8 Steps to Making Your Own Perfume
 
 Learning all of the steps for making your own perfume can be challenging! While this is not a recipe list for making your own perfume, these are steps you'll have to watch out for when you are learning to make your own perfume. After all, you don't want to forget anything when you do finally have the recipes, right? Using too much of one scent but not enough of another can completely screw up one batch of perfume that you've spent forever making!
 
@@ -46,18 +46,18 @@ So, these are just a few steps that you should be aware of when you are diving i
 
 ## Related Posts
 
-- [best leather colognes](https://perfumes.allwomenstalk.com/colognes-to-get-your-man/)
-- [mandarin sky cologne review](https://perfumes.allwomenstalk.com/fab-perfumes-for-women-in-their-20s/)
-- [difference between a mist and perfume](https://perfumes.allwomenstalk.com/differences-between-body-mist-perfume/)
-- [punk perfume](https://perfumes.allwomenstalk.com/punk-rock-perfumes-to-try/)
 - [perfumes for mothers](https://perfumes.allwomenstalk.com/perfumes-for-your-mom-for-mothers-day/)
-- [inexpensive perfumes](https://perfumes.allwomenstalk.com/inexpensive-perfumes-that-smell-amazing/)
+- [punk perfume](https://perfumes.allwomenstalk.com/punk-rock-perfumes-to-try/)
 - [ladies perfume in qatar](https://perfumes.allwomenstalk.com/seductive-perfumes-that-you-should-try/)
-- [best sensual perfumes](https://perfumes.allwomenstalk.com/beautiful-sensual-perfumes-for-women/)
+- [inexpensive perfumes](https://perfumes.allwomenstalk.com/inexpensive-perfumes-that-smell-amazing/)
+- [mandarin sky cologne review](https://perfumes.allwomenstalk.com/fab-perfumes-for-women-in-their-20s/)
 - [classic givenchy perfume](https://perfumes.allwomenstalk.com/classic-perfumes-that-still-rock/)
 - [how can i make my perfume last longer](https://perfumes.allwomenstalk.com/ways-to-make-your-perfume-last-longer/)
-- [7 Tips to Make Your Perfume Stay Fresh ...](https://perfumes.allwomenstalk.com/tips-to-make-your-perfume-stay-fresh/)
-- [8 Tips on How to Wear Perfume ...](https://perfumes.allwomenstalk.com/tips-on-how-to-wear-perfume/)
+- [difference between a mist and perfume](https://perfumes.allwomenstalk.com/differences-between-body-mist-perfume/)
+- [best sensual perfumes](https://perfumes.allwomenstalk.com/beautiful-sensual-perfumes-for-women/)
+- [best leather colognes](https://perfumes.allwomenstalk.com/colognes-to-get-your-man/)
+- [7 Tips to Make Your Perfume Stay Fresh](https://perfumes.allwomenstalk.com/tips-to-make-your-perfume-stay-fresh/)
+- [8 Tips on How to Wear Perfume](https://perfumes.allwomenstalk.com/tips-on-how-to-wear-perfume/)
 
 ## Site Information
 

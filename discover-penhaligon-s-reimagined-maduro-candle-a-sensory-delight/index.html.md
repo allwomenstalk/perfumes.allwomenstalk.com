@@ -1,12 +1,12 @@
 ---
-title: "Why Penhaligon's Maduro Candle is the Talk of the Town..."
-description: "A Beloved Scent for Modern Rituals; Dressed in William's Green; Elevating Home Ambiance"
+title: "Why Penhaligon's Maduro Candle is the Talk of the Town"
+description: "In the world of luxury home fragrances, @Penhaligons has long been a name synonymous with elegance and sophistication."
 url: "https://perfumes.allwomenstalk.com/discover-penhaligon-s-reimagined-maduro-candle-a-sensory-delight/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2026-08-10"
 ---
 
-# Why Penhaligon's Maduro Candle is the Talk of the Town...
+# Why Penhaligon's Maduro Candle is the Talk of the Town
 
 In the world of luxury home fragrances, @Penhaligons has long been a name synonymous with elegance and sophistication. Their new Maduro candle, hand-poured in England, is a testament to their enduring legacy. Blending the rich essences of tobacco, cedarwood, and leather, this scent creates a deeply immersive sensory experience.
 

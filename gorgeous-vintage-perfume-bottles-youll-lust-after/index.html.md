@@ -1,12 +1,12 @@
 ---
-title: "55 Gorgeous Vintage Perfume Bottles You'll Lust after ..."
-description: "Green Butterfly; Vintage Perfume Bottle; 19th Century Bottle; ‘Sirenes’; Swan"
+title: "55 Gorgeous Vintage Perfume Bottles You'll Lust after"
+description: "I've got a new obsession - vintage perfume bottles!"
 url: "https://perfumes.allwomenstalk.com/gorgeous-vintage-perfume-bottles-youll-lust-after/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 55 Gorgeous Vintage Perfume Bottles You'll Lust after ...
+# 55 Gorgeous Vintage Perfume Bottles You'll Lust after
 
 I've got a new obsession - vintage perfume bottles! I've always thought glass to be a wonderful artistic medium and have a small collection of antique and vintage drinking glasses. After seeing some of these vintage perfume bottles, I might just have to start a new hobby.
 
@@ -440,16 +440,16 @@ I'm off to research how to start a collection ... if only! Do you love vintage p
 
 - [best body lotion scents](https://skincare.allwomenstalk.com/sensuous-fall-inspired-scented-lotions/)
 - [zen scented candles](https://lifestyle.allwomenstalk.com/find-your-zen-with-falls-best-scented-candles/)
-- [da bombs bath bombs](https://beauty.allwomenstalk.com/bath-bombs-that-are-da-bomb/)
-- [chess perfume](https://perfumes.allwomenstalk.com/best-ever-tips-for-wearing-perfume/)
-- [perfume for introverts](https://perfumes.allwomenstalk.com/perfumes-based-on-personality-types-that-make-great-gifts/)
 - [virtual perfume](https://apps.allwomenstalk.com/fragrant-apps-for-perfume-lovers/)
 - [how to choose a perfume that suits you](https://perfumes.allwomenstalk.com/tips-for-choosing-a-perfume-thats-right-for-you/)
-- [aftershave gift sets](https://perfumes.allwomenstalk.com/after-shave-gift-sets-to-make-your-men-smell-fab/)
-- [perfume layering with bath and body works](https://perfumes.allwomenstalk.com/ways-to-layer-your-fragrance/)
 - [nest fragrances gift set](https://perfumes.allwomenstalk.com/fragrance-gift-sets-anyone-would-love-to-receive/)
-- [7 Summer Perfumes I Adore ...](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
-- [7 Simply Enchanting Classic French Perfumes ...](https://perfumes.allwomenstalk.com/classic-french-perfumes/)
+- [perfume for introverts](https://perfumes.allwomenstalk.com/perfumes-based-on-personality-types-that-make-great-gifts/)
+- [perfume layering with bath and body works](https://perfumes.allwomenstalk.com/ways-to-layer-your-fragrance/)
+- [aftershave gift sets](https://perfumes.allwomenstalk.com/after-shave-gift-sets-to-make-your-men-smell-fab/)
+- [chess perfume](https://perfumes.allwomenstalk.com/best-ever-tips-for-wearing-perfume/)
+- [da bombs bath bombs](https://beauty.allwomenstalk.com/bath-bombs-that-are-da-bomb/)
+- [7 Summer Perfumes I Adore](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
+- [7 Simply Enchanting Classic French Perfumes](https://perfumes.allwomenstalk.com/classic-french-perfumes/)
 
 ## Site Information
 

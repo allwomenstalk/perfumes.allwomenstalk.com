@@ -1,12 +1,12 @@
 ---
-title: "The Delicious Fragrance That'll Keep Mosquitos Away ..."
-description: "You shouldn't avoid floral perfumes. According to Refinery 29 , there's a study that says, \"Our results challenge the notion that floral, perfume-scented…"
+title: "The Delicious Fragrance That'll Keep Mosquitos Away"
+description: "You shouldn't avoid floral perfumes."
 url: "https://perfumes.allwomenstalk.com/the-delicious-fragrance-thatll-keep-mosquitos-away/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# The Delicious Fragrance That'll Keep Mosquitos Away ...
+# The Delicious Fragrance That'll Keep Mosquitos Away
 
 _ You shouldn't avoid floral perfumes. According to [Refinery 29](https://www.refinery29.com/en-us/2015/10/96591/victorias-secret-bombshell-perfume-mosquito-repellent), there's a study that says, "Our results challenge the notion that floral, perfume-scented sprays, in general, attract mosquitoes. Floral fragrances may provide a masking odor resulting in low mosquito attraction rates, but over a shorter duration of time."
 
@@ -18,18 +18,18 @@ Would you wear this perfume?
 
 ## Related Posts
 
-- [pumpkin scented body wash](https://beauty.allwomenstalk.com/pumpkin-scented-beauty-products-for-an-extra-boost-of-fall-in-your-life/)
-- [paris color riche le stylo golden emerald](https://perfumes.allwomenstalk.com/perfumes-you-can-share-with-your-man/)
-- [Colognes to Buy Your Man if You Want Him Smelling ...](https://perfumes.allwomenstalk.com/buy-these-colognes-to-keep-your-man-smelling-sexy/)
-- [are perfume testers more concentrated](https://perfumes.allwomenstalk.com/secret-tricks-to-get-your-favorite-expensive-fragrance-without-spending-a-fortune/)
-- [7 Holiday Candles to Keep Your House Smelling Fest...](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
-- [It's Time to Consider Switching to a Natural Deodo...](https://skincare.allwomenstalk.com/its-time-to-consider-switching-to-a-natural-deodorant/)
-- [best holiday perfumes](https://perfumes.allwomenstalk.com/the-perfumes-youll-want-to-wear-around-the-holidays/)
+- [9 Scents That'll Take You on a Trip through Perfume History](https://perfumes.allwomenstalk.com/scents-thatll-take-you-on-a-trip-through-perfume-history/)
 - [perfume ads video](https://perfumes.allwomenstalk.com/perfume-ads-thatll-make-you-want-to-spritz-on-a-scent/)
-- [9 Scents That'll Take You on a Trip through Perfum...](https://perfumes.allwomenstalk.com/scents-thatll-take-you-on-a-trip-through-perfume-history/)
-- [These 21 Perfumes Will Make You Feel Warmer in Win...](https://perfumes.allwomenstalk.com/these-perfumes-will-make-you-feel-warmer-in-winter/)
-- [7 Great Summer Moisturizers ...](https://allwomenstalk.com/7-great-summer-moisturizers/)
-- [7 Beauty Products That Smell Amazing ...](https://beauty.allwomenstalk.com/beauty-products-that-smell-amazing/)
+- [7 Holiday Candles to Keep Your House Smelling Festive](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
+- [best holiday perfumes](https://perfumes.allwomenstalk.com/the-perfumes-youll-want-to-wear-around-the-holidays/)
+- [These 21 Perfumes Will Make You Feel Warmer in Winter](https://perfumes.allwomenstalk.com/these-perfumes-will-make-you-feel-warmer-in-winter/)
+- [paris color riche le stylo golden emerald](https://perfumes.allwomenstalk.com/perfumes-you-can-share-with-your-man/)
+- [Colognes to Buy Your Man if You Want Him Smelling Sexy](https://perfumes.allwomenstalk.com/buy-these-colognes-to-keep-your-man-smelling-sexy/)
+- [It's Time to Consider Switching to a Natural Deodorant](https://skincare.allwomenstalk.com/its-time-to-consider-switching-to-a-natural-deodorant/)
+- [are perfume testers more concentrated](https://perfumes.allwomenstalk.com/secret-tricks-to-get-your-favorite-expensive-fragrance-without-spending-a-fortune/)
+- [pumpkin scented body wash](https://beauty.allwomenstalk.com/pumpkin-scented-beauty-products-for-an-extra-boost-of-fall-in-your-life/)
+- [7 Great Summer Moisturizers](https://allwomenstalk.com/7-great-summer-moisturizers/)
+- [7 Beauty Products That Smell Amazing](https://beauty.allwomenstalk.com/beauty-products-that-smell-amazing/)
 
 ## Site Information
 

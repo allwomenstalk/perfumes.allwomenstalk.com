@@ -1,12 +1,12 @@
 ---
-title: "3 Ingredient DIY Solid Perfume ..."
-description: "In this video, learn how to make your own solid perfume ! All it takes is soy wax, coconut oil ,and essential oil. Buy the containers with the highlighted…"
+title: "3 Ingredient DIY Solid Perfume"
+description: "In this video, learn how to make your own solid perfume ! All it takes is soy wax, coconut oil ,and essential oil."
 url: "https://perfumes.allwomenstalk.com/ingredient-diy-solid-perfume/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2019-02-21"
 ---
 
-# 3 Ingredient DIY Solid Perfume ...
+# 3 Ingredient DIY Solid Perfume
 
 In this video, learn **how to make your own solid perfume**!
 
@@ -23,17 +23,17 @@ Good luck!
 ## Related Posts
 
 - [raspberry perfume](https://perfumes.allwomenstalk.com/diy-wild-raspberry-rose-infusion-perfume/)
-- [sensual luxury perfume](https://allwomenstalk.com/luxury-perfumes-to-help-you-exude-sensuality/)
 - [diy body mist](https://perfumes.allwomenstalk.com/diy-vanilla-body-mist/)
 - [dollarama perfume](https://perfumes.allwomenstalk.com/smell-good-without-breaking-the-bank-with-dollar-store-perfumes/)
-- [Trying out the Coach Perfume](https://allwomenstalk.com/trying-out-the-coach-perfume/)
 - [decoded perfumes](https://fashion.allwomenstalk.com/decoding-fragrance-families-and-notes/)
 - [aquavir](https://perfumes.allwomenstalk.com/perfect-everyday-perfumes-you-will-love/)
 - [best black orchid clone](https://allwomenstalk.com/best-perfume-clones-2022/)
+- [sensual luxury perfume](https://allwomenstalk.com/luxury-perfumes-to-help-you-exude-sensuality/)
+- [Coach Fragrance Line & LE Straw Basket with Goodies](https://allwomenstalk.com/coach-fragrance-line-le-straw-basket-with-goodies/)
+- [Trying out the Coach Perfume](https://allwomenstalk.com/trying-out-the-coach-perfume/)
 - [Amour Fragrance, by Kenzo](https://allwomenstalk.com/amour-fragrance-by-kenzo/)
-- [Coach Fragrance Line & LE Straw Basket with Go...](https://allwomenstalk.com/coach-fragrance-line-le-straw-basket-with-goodies/)
-- [Fragrance Tidbits ...](https://allwomenstalk.com/fragrance-tidbits-2/)
-- [A Different Kind of Scent: Organic & Natural P...](https://allwomenstalk.com/a-different-kind-of-scent-organic-natural-perfumes/)
+- [Fragrance Tidbits](https://allwomenstalk.com/fragrance-tidbits-2/)
+- [A Different Kind of Scent: Organic & Natural Perfumes](https://allwomenstalk.com/a-different-kind-of-scent-organic-natural-perfumes/)
 
 ## Site Information
 

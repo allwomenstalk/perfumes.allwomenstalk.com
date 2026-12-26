@@ -1,12 +1,12 @@
 ---
-title: "7 Splendid Perfumes That Drive Men Crazy ..."
-description: "La Perouse by Gilly Hicks; Weekend for Women by Burberry; Gucci by Gucci; Boudoir by Vivienne Westwood; Hypnotic Poison by Dior"
+title: "7 Splendid Perfumes That Drive Men Crazy"
+description: "There are tons of different perfumes that drive men crazy, but do you know them all?"
 url: "https://perfumes.allwomenstalk.com/splendid-perfumes-that-drive-men-crazy/"
 category: "perfumes"
-last_updated: "2026-12-20"
+last_updated: "2024-04-10"
 ---
 
-# 7 Splendid Perfumes That Drive Men Crazy ...
+# 7 Splendid Perfumes That Drive Men Crazy
 
 There are tons of different perfumes that drive men crazy, but do you know them all? I've surveyed a ton of different men and I've found all of the different perfumes that drive men crazy and will make your man addicted to your scent! So, whether you are a Gucci girl or a Burberry chick, check out all of my top perfumes that will really make your man go completely nuts for you!
 
@@ -70,18 +70,18 @@ So girls, now that you know all of the different scents that will drive men craz
 
 ## Related Posts
 
+- [what perfume do guys like most](https://perfumes.allwomenstalk.com/top-perfumes-that-men-love/)
+- [loreal paris riche stylo infinite](https://beauty.allwomenstalk.com/new-perfumes-well-be-rocking-this-season/)
+- [ocean by giorgio armani](https://perfumes.allwomenstalk.com/water-inspired-perfumes-to-try/)
+- [find a similar perfume](https://perfumes.allwomenstalk.com/awesome-perfumes-that-smell-like-soap/)
+- [best lush perfume](https://perfumes.allwomenstalk.com/all-natural-lush-perfumes/)
 - [perfume that looks like a can](https://perfumes.allwomenstalk.com/deliciously-sweet-perfumes-that-smell-like-candy/)
 - [how to make your own perfume](https://perfumes.allwomenstalk.com/steps-to-making-your-own-perfume/)
-- [ladies perfume in qatar](https://perfumes.allwomenstalk.com/seductive-perfumes-that-you-should-try/)
-- [ocean by giorgio armani](https://perfumes.allwomenstalk.com/water-inspired-perfumes-to-try/)
-- [what perfume do guys like most](https://perfumes.allwomenstalk.com/top-perfumes-that-men-love/)
-- [best lush perfume](https://perfumes.allwomenstalk.com/all-natural-lush-perfumes/)
-- [find a similar perfume](https://perfumes.allwomenstalk.com/awesome-perfumes-that-smell-like-soap/)
 - [perfumes for mothers](https://perfumes.allwomenstalk.com/perfumes-for-your-mom-for-mothers-day/)
 - [punk perfume](https://perfumes.allwomenstalk.com/punk-rock-perfumes-to-try/)
-- [loreal paris riche stylo infinite](https://beauty.allwomenstalk.com/new-perfumes-well-be-rocking-this-season/)
-- [7 Strange Perfume Scents ...](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
-- [7 Summer Perfumes I Adore ...](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
+- [ladies perfume in qatar](https://perfumes.allwomenstalk.com/seductive-perfumes-that-you-should-try/)
+- [7 Strange Perfume Scents](https://perfumes.allwomenstalk.com/strange-perfume-scents/)
+- [7 Summer Perfumes I Adore](https://perfumes.allwomenstalk.com/summer-perfumes-i-adore/)
 
 ## Site Information
 

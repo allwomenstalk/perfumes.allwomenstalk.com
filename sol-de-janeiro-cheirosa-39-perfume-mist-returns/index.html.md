@@ -1,12 +1,12 @@
 ---
-title: "Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback …"
-description: "A Fragrance with History - and Heart; The Notes: A Tropical Gourmand That Feels Like Summer; A Fan-Fueled Revival; Wear It Like a Memory"
+title: "Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback"
+description: "Some scents linger in memory long after they’ve vanished from the shelves."
 url: "https://perfumes.allwomenstalk.com/sol-de-janeiro-cheirosa-39-perfume-mist-returns/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2025-06-25"
 ---
 
-# Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback …
+# Sol de Janeiro’s Cheirosa 39 Perfume Mist Makes a Glorious Comeback
 
 Some scents linger in memory long after they’ve vanished from the shelves. **They’re more than fragrance - they’re time capsules, mood elevators,** daydreams bottled in gold. And when one of those beloved scents makes its long-awaited return, it feels like a gift from the beauty gods. We are welcoming back **Cheirosa 39 Perfume Mist from Sol de Janeiro**, now finally in stock by popular demand.
 

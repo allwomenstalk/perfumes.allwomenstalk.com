@@ -1,9 +1,9 @@
 ---
 title: "When Prada's Les Infusions Meets Your Unique Essence"
-description: "Unraveling the Magic of Infusion de Rhubarbe; The Symphony of Prada’s Les Infusions; Crafting Your Signature Scent; Embrace the Infinite Possibilities"
+description: "Imagine walking through a lush garden at dawn, the crisp air carrying a gentle hint of spice and sweetness."
 url: "https://perfumes.allwomenstalk.com/prada-les-infusions-fragrances/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2025-04-14"
 ---
 
 # When Prada's Les Infusions Meets Your Unique Essence

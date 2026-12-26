@@ -1,12 +1,12 @@
 ---
-title: "The Zodiac Gift Guide - 6 Carriere Freres Scents for Every Star Sign ..."
-description: "YUZU — For Gemini & Sagittarius; LA ROSE AIME LA MENTHE — For Taurus & Libra; FRANGIPANI — For Cancer & Pisces; SPEARMINT — For Aries & Leo"
+title: "The Zodiac Gift Guide - 6 Carriere Freres Scents for Every Star Sign"
+description: "As the holidays draw near and gift lists grow longer than winter nights, there’s one universal truth: everyone loves a candle ."
 url: "https://perfumes.allwomenstalk.com/zodiac-gift-guide-6-carriere-freres-scents-every-star-sign/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2025-10-21"
 ---
 
-# The Zodiac Gift Guide \- 6 Carriere Freres Scents for Every Star Sign ...
+# The Zodiac Gift Guide \- 6 Carriere Freres Scents for Every Star Sign
 
 **As the holidays draw near and gift lists grow longer** than winter nights, there’s one universal truth: **everyone loves a candle**. But not just any candle — a candle that smells like them. The kind that feels cosmically aligned, beautifully wrapped, and quietly confident in its magic **ability to turn any room into a sanctuary.**
 

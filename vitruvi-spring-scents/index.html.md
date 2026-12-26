@@ -1,12 +1,12 @@
 ---
-title: "Dive into Spring Bliss with Vitruvi’s New Scents..."
-description: "Orange Grove: A Stroll in the Sun...; Citrus Blossom: Where Gardens Dream...; Creating the Perfect Ambiance...; A Spring of Sensory Bliss..."
+title: "Dive into Spring Bliss with Vitruvi’s New Scents"
+description: "Imagine this: It's a lazy Sunday morning, and you find yourself nestled comfortably in your favorite armchair by the sunlit window."
 url: "https://perfumes.allwomenstalk.com/vitruvi-spring-scents/"
 category: "perfumes"
-last_updated: "2026-12-21"
+last_updated: "2025-03-14"
 ---
 
-# Dive into Spring Bliss with Vitruvi’s New Scents...
+# Dive into Spring Bliss with Vitruvi’s New Scents
 
 Imagine this: It's a lazy Sunday morning, and you find yourself nestled comfortably in your favorite armchair by the sunlit window. A soft breeze dances its way through the open windows, carrying with it the enchanting aroma of citrus groves and blossoming gardens. This very scene could well be a daily ritual, thanks to the latest offerings from [Vitruvi](https://www.instagram.com/vitruvi). This spring, the beloved brand has unveiled two captivating essential oil blends: Orange Grove and Citrus Blossom. Both are here to whisk you away into a world of sunlit adventures and blooming dreams.
 
